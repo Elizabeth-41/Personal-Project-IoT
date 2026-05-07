@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../Tes"
+		},
+		{
+			"name": "DHT22 with ESP32",
+			"path": "."
+		}
+	],
+	"settings": {}
+}

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "author": "Smart Parking",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": 160, "left": 0, "attrs": {} },
+
+    { "type": "wokwi-hc-sr04", "id": "sr1", "top": 0, "left": -160, "attrs": { "label": "Slot A01" } },
+    { "type": "wokwi-led", "id": "led1", "top": 80, "left": -220, "attrs": { "color": "red" } },
+
+    { "type": "wokwi-hc-sr04", "id": "sr2", "top": 0, "left": 160, "attrs": { "label": "Slot A02" } },
+    { "type": "wokwi-led", "id": "led2", "top": 80, "left": 220, "attrs": { "color": "red" } }
+  ],
+  "connections": [
+    ["sr1:VCC", "esp:VIN", "red", []],
+    ["sr1:GND", "esp:GND.1", "black", []],
+    ["sr1:TRIG", "esp:D5", "orange", []],
+    ["sr1:ECHO", "esp:D18", "yellow", []],
+
+    ["sr2:VCC", "esp:VIN", "red", []],
+    ["sr2:GND", "esp:GND.2", "black", []],
+    ["sr2:TRIG", "esp:D19", "orange", []],
+    ["sr2:ECHO", "esp:D21", "yellow", []],
+
+    ["led1:A", "esp:D2", "green", []],
+    ["led1:K", "esp:GND.3", "black", []],
+
+    ["led2:A", "esp:D4", "green", []],
+    ["led2:K", "esp:GND.4", "black", []]
+  ]
+}
